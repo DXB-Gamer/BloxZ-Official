@@ -42,9 +42,10 @@ BloxZ v3.5.0 (19 Dec 2026) adds **chat verification** and the **✔ Verified bad
 - **Database rules:** two new paths, `Susp` and `Cmds`. Type /RTDBrules, Copy, and publish in Firebase, or suspensions and /bring, /freeze, /givebux won't save.
 - **BLXZ-Connect revamp:** the 🔗 Connect chat built into BloxZ has the new look: phone layout with bottom tabs, replies, reactions, edit/delete, pins, typing, report and block, the same verify/✔/suspension rules as BloxZ, and ▶ Join that lands on your friend's server.
 - **🛟 Chat with staff in Connect:** the built-in 🔗 Connect now lists every staff member (owner, developer, admin, mod, helper). Players pick whichever one they want and message them privately, even before they're verified. Staff get a Help requests list.
+- **🛍️ BLXZ-Market:** a new companion app alongside BLXZ-Connect, the start of the BloxZ ecosystem. Tap 🛍️ Market (top bar or side menu) to open it in a new tab, signed in with your BloxZ account. Browse and manage Clans & Teams (join public clans, invite, promote, kick, toggle public/invite-only, transfer ownership or delete your own), send BuxZ to a friend and see your BuxZ payment history, and preview the cosmetics Marketplace catalog. Your spendable BuxZ balance still lives in BloxZ itself on your device, so buying and clan creation (50 BuxZ) happen there - Market surfaces the shared, account-wide parts of the economy (clans and payments) outside the game.
 - **ATP fix (database rules):** ATP: Among The People keeps its lobbies and rooms in its own `atp_game` folder, outside `BloxZ`. The `/RTDBrules` draft now gives `atp_game` read and write, so publishing the rules no longer blocks ATP.
 - **🔒 Ranks only through codes:** every device now signs in to Firebase anonymously (players notice nothing). A staff rank (helper, mod, admin, developer, owner) only comes from typing a real rank code in 🔑 CODE, and it is saved for that device and account (`BloxZ/StaffDev`). Rank codes live hidden in `BloxZ/RankKeys` (only the owner can read them). The database rules now check the rank before anyone can change ranks, bans, kicks, mutes, warnings, suspensions, staff actions, settings, config, announcements, verify and chat codes, or send more than 5000 BuxZ. The old `Roles` list and the `/role` command are gone; ranks show in `BloxZ/Ranks`.
-- **🤬 Chat filter:** swear words (including sh1t, fuuuck, f u c k) become ****, and phone numbers, emails and street addresses become [hidden], in BloxZ chat and in BLXZ-Connect, both when sending and when showing messages. The official BloxZ email is always allowed.
+- **🤬 Chat filter:** swear words (including sh1t, fuuuck, f u c k) become ****, and phone numbers, emails, street addresses and links become [hidden], in BloxZ chat and in BLXZ-Connect, both when sending and when showing messages. The official BloxZ email and BloxZ's own site are always allowed.
 - **🔑 Account recovery:** new accounts get a recovery code at sign-up (Copy / Download, shown once). **Forgot password?** on the log-in screen resets the password with it and gives a new code. Older accounts: owners and developers can reset a password in 🛠️ Staff › Players (one-time password + recovery code).
 - **🛠️ Staff panel:** side menu › 🛠️ Staff, or `/staff`. Tabs: Reports, Players (mute, warn, kick, allow chat, Verified, suspend, reset password, remove rank, history), Ranks (staff list; owner: add/delete rank codes and turn on the shared chat code), Codes, Server (broadcast, lock/clear chat, maintenance, rules).
 - **🔑 /rank.codes (owner only):** shows every rank code grouped by rank (Owner, Developer, Admin, Mod, Helper). You can edit a code, move it to another rank, add new ones (🎲 makes a random code), copy or delete them, and hide or show them. There must always be at least one owner code, so the last one can be renamed but not deleted or moved. Also in 🛠️ Staff › Ranks.
@@ -189,6 +190,8 @@ Please report bugs and problems so they can be reviewed.
 | SP4CED_0UT | 🛡️ Admin |
 
 In game, each rank is switched on by entering its rank code in 🔑 CODE.
+
+**Ownership:** Tope_gaming holds 10.67% ownership of Pixlect Studio / BloxZ, per DXB-Gamer.
 
 ## Credits
 
